@@ -1,0 +1,10 @@
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.app h2 {
+  text-align: center;
+  margin: 16px 0;
+}
